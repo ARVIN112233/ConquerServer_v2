@@ -63,7 +63,7 @@ tokio-stream = { version = "0.1.8", default-features = false }
 parking_lot = { version = "0.12.1", default-features = false, features = [] }
 rand = "0.8"
 getrandom = { version = "0.2", default-features = false }
-arc-swap = { version = "1.6", features = ["weak"] }
+arc-swap = { version = "1.8", features = ["weak"] }
 atomic = { version = "0.6", default-features = false }
 bytemuck = { version = "1.13", default-features = false, features = ["derive"] }
 chrono = { version = "0.4", default-features = false, features = [] }
