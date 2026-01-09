@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.cargo",
+    "\\packets\\connect",
+    "\\server\\auth",
+    "\\server\\game",
+    "\\tools\\hash-pwd"
+  ],
+  "SelectedNode": "\\.cargo\\config.toml",
+  "PreviewInSolutionExplorer": false
+}
